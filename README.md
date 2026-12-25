@@ -12,6 +12,6 @@
 |   𓏵 　 † virgo . isfp　୧　 french & english nd romanian 
  
 
-  ![gif](https://64.media.tumblr.com/79cfc33ae91a307b3671a8e91a5864cd/1a96a4a8b5b8d3d6-20/s75x75_c1/00750eddda40f01cc85e0e6e2266f2ca92161fb2.gifv) **﹑⟡ LOKI & Hobie brown yume <3  Loki <33** . .
+  ![gif](https://files.catbox.moe/ed1qsc.gif) **﹑⟡ ४ LOKI & Hobie brown yume ㅤꨄ︎ ** . .
 ౨౿ .  [RENTRY](https://rentry.co/fairykai) ⊹ [ATABOOK](https://fairykai.atabook.org/)　﹒  discord : identitycrisis
-  ⠀𝜗𓏲⠀pony town : mostly in marvel area
+  ⠀𝜗𓏲⠀pony town : mostly in marvel area   ![gif](https://files.catbox.moe/zhple1.gif)
