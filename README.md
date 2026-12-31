@@ -15,5 +15,4 @@
   ![gif](https://files.catbox.moe/ed1qsc.gif) **⟡ ४ LOKI & Hobie brown yume ㅤꨄ︎** . .
 ౨౿ .  [RENTRY](https://rentry.co/fairykai) ⊹ [ATABOOK](https://fairykai.atabook.org/)　﹒  discord : identitycrisis
   ⠀𝜗𓏲⠀pony town : mostly in marvel area   ![gif](https://files.catbox.moe/zhple1.gif)
-
- 
+![gif](https://private-user-images.githubusercontent.com/283178800/651412195-afa53585-74a3-4db8-9472-33742ace79fd.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg3Mzc2MTMsIm5iZiI6MTc5ODczNzMxMywicGF0aCI6Ii8yODMxNzg4MDAvNjUxNDEyMTk1LWFmYTUzNTg1LTc0YTMtNGRiOC05NDcyLTMzNzQyYWNlNzlmZC5naWY_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjMxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIzMVQxNzE1MTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hZmM0OTRiNGFkNmNiYTQ3MzAyZDRkOTRmYzlmNWRmMzM4ZjZlYjBjYjRmMGQyNmI3ZjdkOGZmYjE1ZjBlMjM5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZnaWYifQ.dJiPJJkXvHF5F95Y2jiEqPzZWEGoYhnhRNNeYRxvlf0)
